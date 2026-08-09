@@ -6,6 +6,15 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [read, setRead ] = useState(0);
+  const [makeup, setMakeup] = useState(0);
+  const [jil, setJil] = useState(0);
+
+   let b;
+  let c;
+  let d;
+
+  const [jil,setJil] = useState(0)
 
   return (
     <>
